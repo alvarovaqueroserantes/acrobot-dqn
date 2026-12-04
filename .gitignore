@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Checkpoints intermedios de entrenamiento (regenerables, no se entregan)
+checkpoint
+checkpoint_*.h5f.index
+checkpoint_*.h5f.data-*
+
+# Nota: los pesos finales (dqn_acrobot_p1/p2/p3 y dqn_Acrobot-v1_weights),
+# los .npy de recompensas y las graficas SI se versionan como entregables.

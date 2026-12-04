@@ -1,0 +1,33 @@
+# =====================================================================
+# Dependencias del proyecto DQN sobre Acrobot-v1
+# El notebook detecta la plataforma e instala el stack adecuado.
+# Este fichero documenta la configuracion VERIFICADA en Mac Apple Silicon.
+# Python 3.9 (entorno conda recomendado).
+# =====================================================================
+
+# --- Mac Apple Silicon (GPU via Metal) ---
+tensorflow-macos==2.12.0
+tensorflow-metal==0.8.0
+
+# --- Restricciones necesarias para tensorflow-macos 2.12 ---
+numpy<1.24
+protobuf<5
+
+# --- Reinforcement Learning ---
+# IMPORTANTE: instalar keras-rl2 con --no-deps para que NO arrastre
+# el paquete generico 'tensorflow' (rompe la GPU en Mac):
+#   pip install keras-rl2==1.0.5 --no-deps
+keras-rl2==1.0.5
+gym==0.17.3
+
+# --- Utilidades ---
+Pillow==9.5.0
+pyglet==1.5.0
+h5py
+matplotlib
+
+# ---------------------------------------------------------------------
+# Windows (GPU CUDA nativa, sin WSL2): usar  tensorflow==2.10.0  en
+# lugar de tensorflow-macos/metal.
+# Google Colab: usar  tensorflow==2.18.0  +  tf-keras==2.18.0.
+# ---------------------------------------------------------------------
